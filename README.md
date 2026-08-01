@@ -1,1 +1,1 @@
-# Arabel
+client: npm install, npm run dev (Vite) at npm run build; ilagay sa README eksaktong command at port (default Vite 5173).# Arabel
